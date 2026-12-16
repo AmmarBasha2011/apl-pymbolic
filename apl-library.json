@@ -1,0 +1,20 @@
+{
+  "name": "pymbolic",
+  "package": "pymbolic",
+  "version": "1.0.0",
+  "title": "مكتبة pymbolic للغة APL",
+  "description": "مكتبة pymbolic للغة APL. كلمات عربية للغة APL تلف حزمة pymbolic.",
+  "entry": "pymbolic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymbolic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymbolic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymbolic"
+}
