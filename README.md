@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة pymbolic للغة APL
 
 مكتبة pymbolic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymbolic`.
